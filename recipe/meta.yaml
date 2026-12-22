@@ -1,5 +1,5 @@
-{% set version = "1.11.9" %}
-{% set sha256 = "06d469f88f38abf630a43f6ea926a8d3dca00928ae98b6f91e419d0f5c7c2405" %}
+{% set version = "1.11.10" %}
+{% set sha256 = "e8aa938ec6fa98c4096a800c92841611cf2d94246e8ab6214e6742ccb553e0b3" %}
 {% set build_number = 0 %}
 {% set deno_version = load_file_regex(load_file='configuration', regex_pattern='export\sDENO=v(\S+)') %}
 {% set deno_dom_version = load_file_regex(load_file='configuration', regex_pattern='export DENO_DOM=v([^-]+)') %}
